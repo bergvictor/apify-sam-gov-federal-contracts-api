@@ -1,0 +1,79 @@
+{
+  "title": "SAM.gov US Federal Contracts & Contracting Officers API Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Search Keywords",
+      "type": "array",
+      "description": "Keywords to search across active SAM.gov opportunities (e.g. 'software', 'cybersecurity', 'artificial intelligence'). Leave empty to pull all latest active opportunities matching your NAICS / notice type filters.",
+      "editor": "stringList",
+      "prefill": ["software"],
+      "default": ["software"]
+    },
+    "naicsCodes": {
+      "title": "NAICS Codes",
+      "type": "array",
+      "description": "Optional 2-to-6 digit NAICS industry codes (e.g. '541511' Custom Computer Programming, '541512' Systems Design, '541519' Other IT, '541330' Engineering).",
+      "editor": "stringList",
+      "prefill": ["541511"],
+      "default": []
+    },
+    "noticeTypes": {
+      "title": "Notice Types",
+      "type": "array",
+      "description": "Filter by SAM.gov notice type codes: o (Solicitation), k (Combined Synopsis/Solicitation), p (Presolicitation), r (Sources Sought), s (Special Notice), a (Award Notice). Leave empty for all types.",
+      "editor": "stringList",
+      "default": []
+    },
+    "setAside": {
+      "title": "Set-Aside Filter",
+      "type": "string",
+      "description": "Optional set-aside substring filter (e.g. 'SBA', '8A', 'SDVOSBC', 'WOSB', 'HUBZone', 'NONE'). Leave blank for all.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "activeOnly": {
+      "title": "Active Opportunities Only",
+      "type": "boolean",
+      "description": "Return only active, non-canceled opportunities.",
+      "default": true
+    },
+    "includeContactDetails": {
+      "title": "Enrich Contracting Officer Contacts & Deadlines",
+      "type": "boolean",
+      "description": "Fetch full SAM.gov opportunity detail records to extract primary & secondary contracting officer names, emails, phones, exact set-aside, NAICS, PSC code, and full plain-text description.",
+      "default": true
+    },
+    "onlyNew": {
+      "title": "Only Return New Opportunities (Delta Monitor)",
+      "type": "boolean",
+      "description": "Remember previously pushed opportunity IDs in a named Apify Key-Value Store so scheduled daily runs only emit and charge for newly posted contracts.",
+      "default": false
+    },
+    "stateStoreName": {
+      "title": "State Key-Value Store Name",
+      "type": "string",
+      "description": "Named Apify Key-Value Store used to persist seen opportunity IDs when onlyNew is enabled.",
+      "editor": "textfield",
+      "default": "sam-gov-seen"
+    },
+    "maxResults": {
+      "title": "Max Opportunities",
+      "type": "integer",
+      "description": "Maximum number of unique opportunities to return (1 to 500).",
+      "minimum": 1,
+      "maximum": 500,
+      "prefill": 15,
+      "default": 25
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Maximum concurrent detail enrichment requests to SAM.gov (1 to 15).",
+      "minimum": 1,
+      "maximum": 15,
+      "default": 8
+    }
+  }
+}
