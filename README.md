@@ -1,5 +1,8 @@
 # SAM.gov US Federal Contracts & Contracting Officers API
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/9U5cF5tRis4/maxresdefault.jpg)](https://youtu.be/9U5cF5tRis4)
+> **Watch the live walkthrough:** [SAM.gov Federal Contracts & Contracting Officer Leads API ($5/1k | n8n + MCP Demo)](https://youtu.be/9U5cF5tRis4)
+
 Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Officer email/phone API** for GovCon teams, B2B proposal agencies, n8n workflows, Clay tables, and MCP AI agents.
 
 Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/sam-gov-contracts/](https://vimplement-tools.pages.dev/sam-gov-contracts/)**, then run bulk NAICS monitoring & delta alerts here at **`$5 / 1,000` contracts**.
