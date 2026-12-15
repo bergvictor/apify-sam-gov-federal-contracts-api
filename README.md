@@ -69,17 +69,17 @@ https://mcp.apify.com/?actors=vimplement/sam-gov-federal-contracts-api
 
 ## Official Global MCP Registry & Interactive Setup Hubs
 
-Connect this Actor alongside all **20 Zero-Proxy Apify APIs** in seconds:
+Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
-- **20 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
-- **19 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom GovCon / Slack / HubSpot / Clay / n8n setup](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation) — live in 48 hours, fixed price, no retainers.
+- **21 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **20 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/).
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom GovCon / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
 
 ---
 
-### More Fast Zero-Proxy APIs by Victor (`vimplement` — 20 Total)
+### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Total)
 - **[USASpending.gov Federal Contract Awards API](https://apify.com/vimplement/usaspending-federal-contract-awards-api)** (`$5/1k`) — Awarded US contracts, prime winners & recompete dates
 - **[US Federal Register Rules & Executive Orders API](https://apify.com/vimplement/federal-register-rules-executive-orders-api)** (`$5/1k`) — Executive Orders, Final Rules & comment deadlines
 - **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$5/1k`) — Active EU/Nordic tenders & buyer emails
@@ -87,4 +87,4 @@ Connect this Actor alongside all **20 Zero-Proxy Apify APIs** in seconds:
 - **[Norway Brreg Company & CEO Registry](https://apify.com/vimplement/norway-brreg-company-lead-registry-scraper)** (`$5/1k`) — Official Norwegian firms, startups & CEOs
 - **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$3/1k`) — Live deliverability & provider check
 - **[PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown)** (`$4/1k`) — OCR, tables & RAG chunks
-- **[Browse all 20 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — GovCon, SEC EDGAR, FDA, jobs, docs, lead gen & AI search
+- **[Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — GovCon, SEC EDGAR, FDA, jobs, docs, lead gen & AI search
