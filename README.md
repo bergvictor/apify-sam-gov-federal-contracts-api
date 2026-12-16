@@ -3,9 +3,44 @@
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/9U5cF5tRis4/maxresdefault.jpg)](https://youtu.be/9U5cF5tRis4)
 > **Watch the live walkthrough:** [SAM.gov Federal Contracts & Contracting Officer Leads API ($5/1k | n8n + MCP Demo)](https://youtu.be/9U5cF5tRis4)
 
-Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Officer email/phone API** for GovCon teams, B2B proposal agencies, n8n workflows, Clay tables, and MCP AI agents.
+Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Officer email/phone API** for GovCon teams, B2B proposal agencies, n8n workflows, Clay tables, and MCP AI agents — priced at **`$5 / 1,000` contracts** (`$0.005/contract`, `$0/mo` minimum).
 
-Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/sam-gov-contracts/](https://vimplement-tools.pages.dev/sam-gov-contracts/)**, then run bulk NAICS monitoring & delta alerts here at **`$5 / 1,000` contracts**.
+> **Try free & compare before you automate:**
+> - **Free Live Browser Checker (zero signup):** [Free SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/)
+> - **BOFU Comparison & Guide:** [GovCon & Public Tenders API Suite (SAM.gov + EU TED + USASpending)](https://vimplement-tools.pages.dev/govcon-tenders-api/) · [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon)
+
+## Why Use This API vs `$5,000–$15,000/yr` GovWin & BidNet
+
+| Feature | This Actor (`vimplement`) | GovWin / BidNet | DIY `sam.gov` Scripts |
+| --- | --- | --- | --- |
+| **Pricing** | **`$5 / 1,000` contracts** (`$0.005/contract`, `$0/mo`) | `$5,000–$15,000/yr` annual contract | Engineering & maintenance time |
+| **Proxies / API Keys** | **None required** (direct `sam.gov` APIs) | Enterprise login / gated API add-on | SAM API key, quota limits & retries |
+| **Officer Contacts** | **Name, `.gov`/`.mil` email & phone + regex recovery** | Manual portal / export seat | Extra per-notice detail calls |
+| **Pre-Billing Filters** | **Keywords, `naicsCodes`, `noticeTypes`, `setAside` (filtered-out = free)** | Portal UI saved searches | Pull & discard non-matching notices |
+| **Delta Deduplication (`onlyNew`)** | **Built-in KV store (`sam-gov-seen`)** | Email digests only | DIY state database |
+| **MCP + n8n Native** | **Yes** (Official MCP Registry + MIT n8n workflows) | No native MCP | Custom HTTP glue |
+
+## 10-Second Claude Code / Cursor MCP Setup
+
+Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or generate multi-Actor configs at **[vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/)**):
+
+```json
+{
+  "mcpServers": {
+    "sam-gov-contracts": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=vimplement/sam-gov-federal-contracts-api",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+- **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~sam-gov-federal-contracts-api/run-sync-get-dataset-items`
+- **Done-For-You 48h GovCon Pipeline (`$299` flat):** [Get daily NAICS alerts wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — `$0` retainer.
 
 ## What This Actor Extracts
 
@@ -59,27 +94,19 @@ Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/sam-
 }
 ```
 
-## Use with MCP (Claude Desktop, Cursor, Windsurf) & n8n
-
-Connect directly via Apify's official MCP endpoint:
-
-```text
-https://mcp.apify.com/?actors=vimplement/sam-gov-federal-contracts-api
-```
-
 ## Official Global MCP Registry & Interactive Setup Hubs
 
-Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
+Connect this Actor alongside all **22 Live APIs** in seconds:
 
-- **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
-- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
-- **21 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
-- **20 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom GovCon / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
+- **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
+- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
+- **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/).
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom GovCon / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — live in 48 hours, fixed price, no retainers.
 
 ---
 
-### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Total)
+### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
 - **[USASpending.gov Federal Contract Awards API](https://apify.com/vimplement/usaspending-federal-contract-awards-api)** (`$5/1k`) — Awarded US contracts, prime winners & recompete dates
 - **[US Federal Register Rules & Executive Orders API](https://apify.com/vimplement/federal-register-rules-executive-orders-api)** (`$5/1k`) — Executive Orders, Final Rules & comment deadlines
 - **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$5/1k`) — Active EU/Nordic tenders & buyer emails
