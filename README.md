@@ -7,8 +7,8 @@ Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Of
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/)
-> - **BOFU Comparison & Guide:** [GovCon & Public Tenders API Suite (SAM.gov + EU TED + USASpending)](https://vimplement-tools.pages.dev/govcon-tenders-api/) · [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon)
+> - **Technical Guides & Comparisons:** [SAM.gov API Python Tutorial](https://vimplement-tools.pages.dev/guides/sam-gov-api-python-tutorial/) · [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/) · [GovCon & Public Tenders API Suite (SAM.gov + EU TED + USASpending)](https://vimplement-tools.pages.dev/govcon-tenders-api/)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=sam)
 
 ## Why Use This API vs `$5,000–$15,000/yr` GovWin & BidNet
 
@@ -40,7 +40,7 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~sam-gov-federal-contracts-api/run-sync-get-dataset-items`
-- **Done-For-You 48h GovCon Pipeline (`$299` flat):** [Get daily NAICS alerts wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — `$0` retainer.
+- **Optional Done-For-You 48h Async GovCon Pipeline (`$299` flat):** [Request an async daily NAICS alerts pipeline wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=sam) — `$0` retainer, no calls required.
 
 ## What This Actor Extracts
 
@@ -101,8 +101,9 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **Technical Guides:** [SAM.gov API Python Tutorial](https://vimplement-tools.pages.dev/guides/sam-gov-api-python-tutorial/) · [SAM.gov + EU TED Automated n8n Alerts Guide](https://vimplement-tools.pages.dev/guides/sam-gov-eu-ted-tenders-n8n-alerts/) — Python pagination, Contracting Officer extraction, and delta n8n monitoring.
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom GovCon / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=govcon) — live in 48 hours, fixed price, no retainers.
+- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async SAM.gov / GovCon Slack, HubSpot, Clay, or n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=sam) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ---
 
