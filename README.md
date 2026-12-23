@@ -1,9 +1,9 @@
 # SAM.gov US Federal Contracts & Contracting Officers API
 
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/9U5cF5tRis4/maxresdefault.jpg)](https://youtu.be/9U5cF5tRis4)
-> **Watch the live walkthrough:** [SAM.gov Federal Contracts & Contracting Officer Leads API ($5/1k | n8n + MCP Demo)](https://youtu.be/9U5cF5tRis4)
+> **Watch the live walkthrough:** [SAM.gov Federal Contracts & Contracting Officer Leads API ($3/1k | n8n + MCP Demo)](https://youtu.be/9U5cF5tRis4)
 
-Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Officer email/phone API** for GovCon teams, B2B proposal agencies, n8n workflows, Clay tables, and MCP AI agents — priced at **`$5 / 1,000` contracts** (`$0.005/contract`, `$0/mo` minimum).
+Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Officer email/phone API** for GovCon teams, B2B proposal agencies, n8n workflows, Clay tables, and MCP AI agents — priced at **`$3 / 1,000` contracts** (`$0.003/contract` on Free; down to **`$1.80 / 1,000`** on Gold — up to 40% off, `$0.00005` start, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free SAM.gov Federal Contracts Lookup](https://vimplement-tools.pages.dev/sam-gov-contracts/)
@@ -14,7 +14,7 @@ Fast, zero-proxy **SAM.gov federal contract opportunity scraper & Contracting Of
 
 | Feature | This Actor (`vimplement`) | GovWin / BidNet | DIY `sam.gov` Scripts |
 | --- | --- | --- | --- |
-| **Pricing** | **`$5 / 1,000` contracts** (`$0.005/contract`, `$0/mo`) | `$5,000–$15,000/yr` annual contract | Engineering & maintenance time |
+| **Pricing** | **`$3 / 1,000` contracts** (`$0.003/contract`; Gold **`$1.80/1k`**, `$0.00005` start, `$0/mo`) | `$5,000–$15,000/yr` annual contract | Engineering & maintenance time |
 | **Proxies / API Keys** | **None required** (direct `sam.gov` APIs) | Enterprise login / gated API add-on | SAM API key, quota limits & retries |
 | **Officer Contacts** | **Name, `.gov`/`.mil` email & phone + regex recovery** | Manual portal / export seat | Extra per-notice detail calls |
 | **Pre-Billing Filters** | **Keywords, `naicsCodes`, `noticeTypes`, `setAside` (filtered-out = free)** | Portal UI saved searches | Pull & discard non-matching notices |
@@ -52,8 +52,17 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 
 ## Transparent Pay-Per-Event Pricing
 
-- **Actor start:** `$0.001`
-- **Per extracted contract (`contract-extracted`):** `$0.005` (`$5` per `1,000` contracts — filtered-out and previously seen `onlyNew` items are free).
+- **Actor start (`apify-actor-start`):** `$0.00005` per run (per GB memory, min 1 event)
+- **Per extracted contract (`contract-extracted`):** filtered-out and previously seen `onlyNew` items are free, with automatic Apify tier discounts up to **40% off**
+
+| Apify Plan Tier | Per Contract (`contract-extracted`) | Per 1,000 Contracts | Volume Discount |
+| --- | --- | --- | --- |
+| **FREE** | `$0.003` | **`$3.00`** | Standard |
+| **BRONZE** | `$0.00255` | **`$2.55`** | 15% off |
+| **SILVER** | `$0.0021` | **`$2.10`** | 30% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0018` | **`$1.80`** | **40% off** |
+
+> **Cost example:** Extracting `1,000` SAM.gov federal contract opportunities with Contracting Officer emails & phones costs **`$3.00`** on Free (or **`$1.80`** on Gold) + `$0.00005` start — vs `$5,000–$15,000/yr` GovWin / BidNet contracts.
 
 ## Example Input
 
@@ -108,11 +117,11 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 ---
 
 ### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
-- **[USASpending.gov Federal Contract Awards API](https://apify.com/vimplement/usaspending-federal-contract-awards-api)** (`$5/1k`) — Awarded US contracts, prime winners & recompete dates
-- **[US Federal Register Rules & Executive Orders API](https://apify.com/vimplement/federal-register-rules-executive-orders-api)** (`$5/1k`) — Executive Orders, Final Rules & comment deadlines
-- **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$5/1k`) — Active EU/Nordic tenders & buyer emails
-- **[Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)** (`$4/1k`) — Live YES/NO odds, spreads & volume
-- **[Norway Brreg Company & CEO Registry](https://apify.com/vimplement/norway-brreg-company-lead-registry-scraper)** (`$5/1k`) — Official Norwegian firms, startups & CEOs
-- **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$3/1k`) — Live deliverability & provider check
+- **[USASpending.gov Federal Contract Awards API](https://apify.com/vimplement/usaspending-federal-contract-awards-api)** (`$3/1k`) — Awarded US contracts, prime winners & recompete dates
+- **[US Federal Register Rules & Executive Orders API](https://apify.com/vimplement/federal-register-rules-executive-orders-api)** (`$2.50/1k`) — Executive Orders, Final Rules & comment deadlines
+- **[EU & Norway TED Public Tenders API](https://apify.com/vimplement/eu-ted-public-procurement-tenders-api)** (`$3/1k`) — Active EU/Nordic tenders & buyer emails
+- **[Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)** (`$2.50/1k`) — Live YES/NO odds, spreads & volume
+- **[Norway Brreg Company & CEO Registry](https://apify.com/vimplement/norway-brreg-company-lead-registry-scraper)** (`$2.50/1k`) — Official Norwegian firms, startups & CEOs
+- **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$1.50/1k`) — Live deliverability & provider check
 - **[PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown)** (`$4/1k`) — OCR, tables & RAG chunks
 - **[Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — GovCon, SEC EDGAR, FDA, jobs, docs, lead gen & AI search
