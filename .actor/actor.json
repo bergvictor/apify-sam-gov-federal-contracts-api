@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "sam-gov-federal-contracts-api",
   "title": "SAM.gov US Federal Contracts & Contracting Officers API",
-  "description": "Fast zero-proxy SAM.gov US federal contract opportunities, RFPs, sources sought & contracting officer emails/phones by keyword, NAICS, notice type & set-aside with onlyNew monitoring for GovCon, n8n, and MCP agents at $5/1k.",
+  "description": "Fast zero-proxy SAM.gov US federal contract opportunities, RFPs, sources sought & contracting officer emails/phones by keyword, NAICS, notice type & set-aside with onlyNew monitoring for GovCon, n8n, and MCP agents at $3/1k.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,
