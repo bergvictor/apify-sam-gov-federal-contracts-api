@@ -1,6 +1,6 @@
 {
   "queries": ["software"],
-  "naicsCodes": ["541511"],
+  "naicsCodes": [],
   "includeContactDetails": true,
-  "maxResults": 15
+  "maxResults": 10
 }

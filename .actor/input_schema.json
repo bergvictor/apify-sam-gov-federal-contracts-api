@@ -1,5 +1,6 @@
 {
   "title": "SAM.gov US Federal Contracts & Contracting Officers API Input",
+  "description": "Click Start to preview 10 active US federal software contracts with contracting officer contacts (~$0.03) — or change Search Keywords / NAICS Codes for any sector.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -8,15 +9,14 @@
       "type": "array",
       "description": "Keywords to search across active SAM.gov opportunities (e.g. 'software', 'cybersecurity', 'artificial intelligence'). Leave empty to pull all latest active opportunities matching your NAICS / notice type filters.",
       "editor": "stringList",
-      "prefill": ["software"],
-      "default": ["software"]
+      "prefill": ["software"]
     },
     "naicsCodes": {
       "title": "NAICS Codes",
       "type": "array",
       "description": "Optional 2-to-6 digit NAICS industry codes (e.g. '541511' Custom Computer Programming, '541512' Systems Design, '541519' Other IT, '541330' Engineering).",
       "editor": "stringList",
-      "prefill": ["541511"],
+      "prefill": [],
       "default": []
     },
     "noticeTypes": {
@@ -64,7 +64,7 @@
       "description": "Maximum number of unique opportunities to return (1 to 500).",
       "minimum": 1,
       "maximum": 500,
-      "prefill": 15,
+      "prefill": 10,
       "default": 25
     },
     "maxConcurrency": {

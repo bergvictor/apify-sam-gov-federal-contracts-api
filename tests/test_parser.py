@@ -1,3 +1,10 @@
+import asyncio
+import json
+from pathlib import Path
+
+import httpx
+
+from src.main import _search_sam
 from src.parser import matches_set_aside, normalize_opportunity, strip_html
 
 
@@ -62,3 +69,28 @@ def test_matches_set_aside_filter():
     assert matches_set_aside(row, "")
     assert matches_set_aside(row, "sba")
     assert not matches_set_aside(row, "8A")
+
+
+def test_search_sam_supports_naics_without_query_and_schema_has_no_filter_trap():
+    captured: list[dict[str, str]] = []
+
+    def handler(req: httpx.Request) -> httpx.Response:
+        captured.append(dict(req.url.params))
+        return httpx.Response(200, json={"_embedded": {"results": [{"_id": "abc123", "title": "Building Renovation"}]}})
+
+    async def _run():
+        async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as c:
+            return await _search_sam(c, query="", naics_codes=["236220"], notice_types=[], active_only=True, target_count=10)
+
+    res = asyncio.run(_run())
+    assert len(res) == 1
+    assert "q" not in captured[0]
+    assert captured[0]["naics"] == "236220"
+
+    schema = json.loads((Path(__file__).resolve().parents[1] / ".actor" / "input_schema.json").read_text(encoding="utf-8"))
+    props = schema["properties"]
+    assert schema["description"]
+    assert props["queries"]["prefill"] == ["software"]
+    assert "default" not in props["queries"]
+    assert props["naicsCodes"]["prefill"] == []
+    assert props["maxResults"]["prefill"] == 10
